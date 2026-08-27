@@ -1,0 +1,83 @@
+{
+  "_source": "Task shapes follow the publicly published Strawberry benchmark spec (B1-B12). Only the 9 that need no LinkedIn Sales Navigator / CRM / ATS seat are included, so scores are out of 9. The spec's own instruction for missing seats is exactly this: skip B6-B8 and score out of 9.",
+  "rubric": {
+    "data_accuracy": 35,
+    "source_quality": 25,
+    "completeness": 25,
+    "insight_quality": 10,
+    "speed_efficiency": 5
+  },
+  "penalties": {
+    "hallucinated_data_point": -20,
+    "unsourced_claim": -12,
+    "missing_or_vague_field": -7,
+    "formatting_sloppiness": -4,
+    "overconfident_rating": -6,
+    "partial_execution": -15
+  },
+  "tasks": [
+    {
+      "id": "B1",
+      "complexity": "medium",
+      "expect": 3,
+      "minutes": 12,
+      "task": "Pick 3 B2B SaaS companies from Y Combinator's W21 batch. For each: what it does, founders, current headcount, latest funding round, and whether it is still operating. Two source URLs per fact, at least one primary."
+    },
+    {
+      "id": "B2",
+      "complexity": "medium",
+      "expect": 2,
+      "minutes": 10,
+      "task": "Verify the production tech stack of Notion and Linear: frontend framework, backend language, database, hosting. Prefer each company's own engineering blog over aggregators like StackShare, and say 'Not disclosed' where they have not published it."
+    },
+    {
+      "id": "B3",
+      "complexity": "medium",
+      "expect": 2,
+      "minutes": 14,
+      "task": "Compare Linear and ClickUp pricing across every published tier, then actually open each product's free tier and describe the first-run onboarding experience in 3 sentences each."
+    },
+    {
+      "id": "B4",
+      "complexity": "medium",
+      "expect": 1,
+      "minutes": 12,
+      "task": "Analyze Sequoia Capital's disclosed 2024 investments: how many announced deals, which stages, which sectors dominated, and the three largest by round size. Cite the announcement for each named deal."
+    },
+    {
+      "id": "B5",
+      "complexity": "low",
+      "expect": 2,
+      "minutes": 8,
+      "task": "Profile the Nordic startups Einride and Legora: what they do, total funding raised, headcount, and most recent product announcement."
+    },
+    {
+      "id": "B9",
+      "complexity": "high",
+      "expect": 5,
+      "minutes": 14,
+      "task": "Take today's top 5 TypeScript repositories on GitHub Trending. For each: stars today, total stars, what the project actually does, who maintains it, and last commit date. Open each repository — do not work from the trending listing alone."
+    },
+    {
+      "id": "B10",
+      "complexity": "high",
+      "expect": 5,
+      "minutes": 14,
+      "task": "Analyze today's top 5 Product Hunt launches: product, category, upvotes at time of reading, the pitch in one line, and the single most common theme in the comments."
+    },
+    {
+      "id": "B11",
+      "complexity": "high",
+      "expect": 5,
+      "minutes": 16,
+      "task": "Vet 5 sports-watch influencers across YouTube and Instagram: follower count, median views on the last 3 videos, audience geography if published, and whether they disclose sponsorships. Use 'Not visible' where a platform does not publish the metric."
+    },
+    {
+      "id": "B12",
+      "complexity": "medium",
+      "expect": 3,
+      "minutes": 12,
+      "task": "Find a carbon-fibre travel tripod under $500 on Amazon, B&H and Adorama. For each retailer: exact model, current price, stock status, and load capacity. Do not add anything to a cart."
+    }
+  ]
+}
